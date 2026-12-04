@@ -4,13 +4,15 @@ import matplotlib.pyplot as plt
 
 from fcfs import fcfs
 from sjf import sjf
+from sjfpremtion import srtf
 
 sl.set_page_config(page_title="CPU Scheduling Visualizer",
                    layout="wide")
 
 sl.title("CPU Scheduling Visualizer")
 
-algorithm = sl.selectbox("Select Algorithm", ["FCFS", "SJF"])
+algorithm = sl.selectbox("Select Algorithm",
+                         ["FCFS", "SJF", "SRTF"])
 
 n = sl.number_input("Number of Processes",
                     min_value=1, step=1)
@@ -57,6 +59,11 @@ if sl.button("Solve"):
     elif algorithm == "SJF":
 
         results, gantt_chart, avg_tat, avg_wt, cpu_utilization = sjf(
+            process, arrival_time, burst_time)
+
+    elif algorithm == "SRTF":
+
+        results, gantt_chart, avg_tat, avg_wt, cpu_utilization = srtf(
             process, arrival_time, burst_time)
 
     # Results table
