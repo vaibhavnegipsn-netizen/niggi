@@ -25,15 +25,6 @@ Matplotlib	Gantt chart visualization
 GitHub	Source code hosting
 Streamlit Community Cloud	Web application deployment
 
-
-Project Structure
-.
-├── fcfs.py          # FCFS scheduling logic
-├── sjf.py           # Non-preemptive SJF logic
-├── sjfpremtion.py   # SRTF scheduling logic
-├── gui.py           # Streamlit interface
-├── requirements.txt # Python dependencies
-└── README.md        # Project documentation
 Run Locally
 1. Download or clone this repository and open its folder in a terminal.
 2. Install the dependencies:
